@@ -1,3 +1,3 @@
 Welcome to the henm1617 wiki!
 
-[Getting Started (linux)](LinuxSetup)
+[Getting Started (linux)](SetupLinux)
