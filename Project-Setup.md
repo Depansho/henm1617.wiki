@@ -7,7 +7,7 @@ To get the Project running, you need to do several things
 
 ## Setup Database
 
-There are multiple options, to setup the database. The following will show you 2 different Options.
+There are multiple ways, to setup the database. The following will show you 2 different Options.
 
 ### 1.Option: Command line
 
