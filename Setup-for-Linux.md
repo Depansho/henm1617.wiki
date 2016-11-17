@@ -70,6 +70,21 @@ start setup with following command:
 ```{r, engine='bash', count_lines}
  mysql_install_db 
 ```
-...
 
+Follow the instructions of the setup. leave everything default. If you running the script the first time, your passwort is blank
+
+```mysql
+Change the root password? [Y/n] n
+
+Remove anonymous users? [Y/n] y
+
+Disallow root login remotely? [Y/n] y
+
+Remove test database and access to it? [Y/n] y
+
+
+Reload privilege tables now? [Y/n] y
+```
+
+That's it! If you want, you can also install php storm as IDE. For getting the project running, follow the instructions in [Project Setup](Project Setup)
 
