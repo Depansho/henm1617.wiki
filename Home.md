@@ -1,4 +1,4 @@
 Welcome to the henm1617 wiki!
 
-- [Setup for (linux)](Setup for Linux)
-- [Project Setup](Project Setup)
+- [Setup Enviroment (linux)](Setup Enviroment Linux)
+- [General Project Setup](General Project Setup)
